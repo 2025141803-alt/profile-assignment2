@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Profile Form</title>
+    <style>
+        body {
+            background: #FFF8C6;
+            font-family: Arial;
+        }
+
+        .form-container {
+            width: 400px;
+            margin: 50px auto;
+            background: #FFD6E7;
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border: 1px solid #aaa;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #ff6fa8;
+            color: white;
+            border: none;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Personal Profile</h2>
+
+    <form action="ProfileServlet" method="post">
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="text" name="studentId" placeholder="Student ID" required>
+        <input type="text" name="program" placeholder="Program" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="text" name="hobbies" placeholder="Hobbies">
+        <textarea name="intro" placeholder="Self introduction"></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
